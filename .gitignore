@@ -1,0 +1,29 @@
+# Byte-compiled / packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Test, lint, and typecheck caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated report outputs
+cursos_gratis.html
+resultados.md
+resultados.json
+resultados.html
+
+# Local environment secrets
+.env
+.env.*
